@@ -6,7 +6,6 @@
     <meta name="description" content="Portfolio of Eugene Zhinzhin - Data Scientist, AI Engineer, and Business Intelligence Specialist based in Cork, Ireland.">
     <meta name="theme-color" content="#0f0f11">
 
-    <!-- Open Graph -->
     <meta property="og:title" content="Eugene Zhinzhin | Data Scientist & AI Engineer">
     <meta property="og:description" content="Data Scientist & AI Engineer specializing in Python, SQL, Machine Learning, and Cloud Infrastructure. Based in Cork, Ireland.">
     <meta property="og:type" content="website">
@@ -24,7 +23,20 @@
 </head>
 <body>
 
-    <!-- HERO SECTION -->
+    <!-- NAV -->
+    <nav class="nav" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">E<span>Z</span></a>
+            <ul class="nav-links">
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
     <section class="hero">
         <div class="hero-bg">
             <div class="node"></div>
@@ -60,47 +72,143 @@
         </div>
     </section>
 
-    <!-- SKILLS DASHBOARD -->
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+        <div class="container">
+            <span class="mono">Selected Work</span>
+            <h2>Projects</h2>
+
+            <div class="projects-grid">
+                <!-- Project 1: AWS DS Pipeline -->
+                <article class="project-card">
+                    <div class="project-thumb">
+                        <svg width="48" height="48" fill="none" stroke="#2a9d8f" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"></path><polyline points="3.27,6.96 12,12.01 20.73,6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">AWS Data Science Pipeline</h3>
+                        <p class="project-desc">End-to-end ML pipeline deployed on AWS Elastic Beanstalk. Automated feature engineering, model training, and REST API serving with PostgreSQL backing store.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">AWS</span>
+                            <span class="project-tag">Elastic Beanstalk</span>
+                            <span class="project-tag">Flask</span>
+                            <span class="project-tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/eugenezhinzhin/aws-ds-pipeline" target="_blank" rel="noopener">
+                                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: LLMs on Consumer Devices -->
+                <article class="project-card">
+                    <div class="project-thumb">
+                        <svg width="48" height="48" fill="none" stroke="#e9c46a" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">LLMs on Consumer Devices</h3>
+                        <p class="project-desc">Final-year research project evaluating the viability of running large language models on consumer hardware. Benchmarked inference latency, cost, and privacy trade-offs across device tiers.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">LLMs</span>
+                            <span class="project-tag">Prompt Engineering</span>
+                            <span class="project-tag">Benchmarking</span>
+                            <span class="project-tag">Cloud</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/eugenezhinzhin/llm-consumer-devices" target="_blank" rel="noopener">
+                                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Cloud Performance Benchmark -->
+                <article class="project-card">
+                    <div class="project-thumb">
+                        <svg width="48" height="48" fill="none" stroke="#2a9d8f" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V10"></path><path d="M18 20V4"></path><path d="M6 20v-4"></path></svg>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Cloud Performance Benchmark</h3>
+                        <p class="project-desc">Comparative performance analysis of virtualized workloads: VMs vs. bare-metal host vs. Docker containers. Measured CPU, memory, and I/O overhead across configurations.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Linux</span>
+                            <span class="project-tag">Docker</span>
+                            <span class="project-tag">Virtualization</span>
+                            <span class="project-tag">Benchmarking</span>
+                            <span class="project-tag">Shell</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/eugenezhinzhin/cloud-benchmark" target="_blank" rel="noopener">
+                                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
     <section class="section" id="skills">
         <div class="container">
             <span class="mono">Technical Arsenal</span>
             <h2>Core Competencies</h2>
 
-            <div class="dashboard-panel">
-                <div class="skill-category">
-                    <h4>Programming & Data</h4>
-                    <div class="skill-grid">
-                        <div class="skill-item"><div class="skill-header"><span>Python (Pandas, NumPy)</span><span>95%</span></div><div class="progress-bar"><div class="progress-fill" data-width="95%"></div></div></div>
-                        <div class="skill-item"><div class="skill-header"><span>SQL & NoSQL</span><span>90%</span></div><div class="progress-bar"><div class="progress-fill" data-width="90%"></div></div></div>
-                        <div class="skill-item"><div class="skill-header"><span>R & Java</span><span>75%</span></div><div class="progress-bar"><div class="progress-fill" data-width="75%"></div></div></div>
-                        <div class="skill-item"><div class="skill-header"><span>REST API & SDKs</span><span>85%</span></div><div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div></div>
+            <div class="skills-tags-panel">
+                <div class="skill-group">
+                    <h4>Languages & Data</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">R</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">REST APIs</span>
                     </div>
                 </div>
-
-                <div class="skill-category">
-                    <h4>ML, AI & Serverless</h4>
-                    <div class="skill-grid">
-                        <div class="skill-item"><div class="skill-header"><span>Scikit-learn & ML</span><span>85%</span></div><div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div></div>
-                        <div class="skill-item"><div class="skill-header"><span>LLMs & Prompt Eng.</span><span>88%</span></div><div class="progress-bar"><div class="progress-fill" data-width="88%"></div></div></div>
-                        <div class="skill-item"><div class="skill-header"><span>RAG Systems</span><span>80%</span></div><div class="progress-bar"><div class="progress-fill" data-width="80%"></div></div></div>
-                        <div class="skill-item"><div class="skill-header"><span>Power BI & Tableau</span><span>90%</span></div><div class="progress-bar"><div class="progress-fill" data-width="90%"></div></div></div>
+                <div class="skill-group">
+                    <h4>ML & AI</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">LLMs</span>
+                        <span class="skill-tag">RAG Systems</span>
+                        <span class="skill-tag">Prompt Engineering</span>
+                        <span class="skill-tag">Model Deployment</span>
                     </div>
                 </div>
-
-                <div class="skill-category">
-                    <h4>Business Systems</h4>
-                    <div class="skill-grid">
-                        <div class="skill-item"><div class="skill-header"><span>Solution Architecture</span><span>85%</span></div><div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div></div>
-                        <div class="skill-item"><div class="skill-header"><span>Process Optimization</span><span>90%</span></div><div class="progress-bar"><div class="progress-fill" data-width="90%"></div></div></div>
-                        <div class="skill-item"><div class="skill-header"><span>Jira & Workflow</span><span>85%</span></div><div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div></div>
-                        <div class="skill-item"><div class="skill-header"><span>Stakeholder Eng.</span><span>95%</span></div><div class="progress-bar"><div class="progress-fill" data-width="95%"></div></div></div>
+                <div class="skill-group">
+                    <h4>Tools & Platforms</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Elastic Beanstalk</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Tableau</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Jupyter</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h4>Business</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Solution Architecture</span>
+                        <span class="skill-tag">Process Optimization</span>
+                        <span class="skill-tag">Jira</span>
+                        <span class="skill-tag">Stakeholder Management</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- EXPERIENCE TIMELINE -->
+    <!-- EXPERIENCE -->
     <section class="section" id="experience">
         <div class="container">
             <span class="mono">Professional Journey</span>
@@ -180,7 +288,7 @@
         </div>
     </section>
 
-    <!-- LEADERSHIP SECTION -->
+    <!-- LEADERSHIP -->
     <section class="section" id="leadership">
         <div class="container">
             <span class="mono">Leadership & Impact</span>
@@ -205,8 +313,8 @@
         </div>
     </section>
 
-    <!-- FOOTER -->
-    <section class="section" style="text-align: center; border-bottom: none; padding-bottom: 2rem;">
+    <!-- FOOTER / CONTACT -->
+    <section class="section" id="contact" style="text-align: center; border-bottom: none; padding-bottom: 2rem;">
         <div class="container">
             <h2>Let's Build Something Intelligent</h2>
             <p style="margin: 1rem 0 2rem;">Open to opportunities in Data Science, AI Engineering, and Backend Development.</p>
