@@ -1,4 +1,12 @@
-// --- PORTRAIT (portrait.txt method) ---
+// --- CONTACT & REPO LINKS (not exposed in HTML) ---
+const contactEmail = 'eugene.linkin@gmail.com';
+const repoLinks = [
+    'https://github.com/Passe-Sleeper/aws-elastic-beanstalk-rds-app',
+    'https://github.com/Passe-Sleeper/Final-Year-Project',
+    'https://github.com/Passe-Sleeper/cloud-performance-benchmark'
+];
+
+// --- PORTRAIT ---
 fetch('portrait.txt')
     .then(res => res.text())
     .then(data => {
@@ -55,6 +63,15 @@ function showToast(message) {
     toast.classList.add('show');
     setTimeout(() => toast.classList.remove('show'), 3000);
 }
+
+// --- REPO LINKS ---
+document.querySelectorAll('.project-link').forEach(link => {
+    link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const idx = link.getAttribute('data-repo');
+        if (repoLinks[idx]) window.open(repoLinks[idx], '_blank', 'noopener');
+    });
+});
 
 // --- TIMELINE TOGGLE (click + keyboard) ---
 function toggleTimeline(element) {
