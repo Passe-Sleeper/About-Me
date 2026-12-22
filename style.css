@@ -125,6 +125,24 @@ a.contact-link {
 a.contact-link:hover { color: var(--accent-secondary); }
 a.contact-link:focus-visible { outline: 2px solid var(--accent-primary); outline-offset: 2px; border-radius: 4px; }
 
+button.contact-link {
+    background: none;
+    border: none;
+    font-family: inherit;
+    color: var(--text-muted);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: 0.3s;
+    font-size: 0.9rem;
+    cursor: pointer;
+    padding: 0.5rem 0;
+    min-height: 44px;
+}
+button.contact-link:hover { color: var(--accent-secondary); }
+button.contact-link:focus-visible { outline: 2px solid var(--accent-primary); outline-offset: 2px; border-radius: 4px; }   
+
 /* --- HERO --- */
 .hero { min-height: 90vh; display: flex; align-items: center; position: relative; padding-top: 56px; }
 .hero-layout { display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: center; position: relative; z-index: 2; }
