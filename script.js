@@ -1,3 +1,10 @@
+// --- PORTRAIT (portrait.txt method) ---
+fetch('portrait.txt')
+    .then(res => res.text())
+    .then(data => {
+        document.getElementById('portrait').src = data.trim();
+    });
+
 // --- TYPED EFFECT ---
 const roles = ["Data Scientist", "AI Engineer", "Business Intelligence", "Backend Developer", "Cloud Enthusiast"];
 let roleIndex = 0, charIndex = 0, isDeleting = false;
@@ -48,19 +55,6 @@ function showToast(message) {
     toast.classList.add('show');
     setTimeout(() => toast.classList.remove('show'), 3000);
 }
-
-// --- SCROLL ANIMATIONS ---
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting && entry.target.classList.contains('dashboard-panel')) {
-            entry.target.querySelectorAll('.progress-fill').forEach(bar => {
-                bar.style.width = bar.getAttribute('data-width');
-            });
-        }
-    });
-}, { threshold: 0.1 });
-
-document.querySelectorAll('.dashboard-panel').forEach(el => observer.observe(el));
 
 // --- TIMELINE TOGGLE (click + keyboard) ---
 function toggleTimeline(element) {
